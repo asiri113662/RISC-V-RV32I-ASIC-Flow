@@ -39,8 +39,4 @@ RISC-V-RV32I-ASIC-Flow/
 ├── results/
 │   ├── top.gds                # Final signoff GDSII layout
 │   └── metrics.json           # Post-PnR PPA and signoff metrics
-├── docs/
-│   ├── waveform.png           # GTKWave functional simulation waveform
-│   ├── layout_full.png        # KLayout full-chip floorplan & power grid view
-│   └── layout_zoomed.png      # KLayout zoomed-in standard cells & routing view
 └── README.md
