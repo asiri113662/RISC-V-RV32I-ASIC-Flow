@@ -1,4 +1,4 @@
-# 32-bit Single-Cycle RISC-V (RV32I) Processor — RTL to GDSII
+# 32-bit Single-Cycle RISC-V (RV32I) Processor - RTL to GDSII
 
 A 32-bit Single-Cycle RISC-V (`RV32I`) processor designed from scratch in Verilog HDL, functionally verified using Icarus Verilog & GTKWave, and hardened into a physical ASIC layout (GDSII) using **OpenLane 2** and the **SkyWater 130nm PDK** (`sky130_fd_sc_hd`).
 
